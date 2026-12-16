@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercises - English Learning Lab</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+    <nav>
+        <a href="/">Home</a>
+        <a href="/lessons">Lessons</a>
+        <a href="/exercises">Exercises</a>
+        <a href="/about">About</a>
+    </nav>
+
+    <h1>English Exercises</h1>
+    <p>Test your understanding of the lesson.</p>
+
+    <form method="POST" action="/exercises">
+
+    {% for item in exercises %}
+        <h2>Question {{ loop.index }}</h2>
+
+        <p>{{ item.question }}</p>
+
+        {% set question_number = loop.index0 %}
+
+        {% for option in item.options %}
+            <label>
+                <input
+                    type="radio"
+                    name="question_{{ question_number }}"
+                    value="{{ option }}"
+                    required>
+                {{ option }}
+            </label>
+            <br>
+        {% endfor %}
+
+    {% endfor %}
+
+    <button type="submit">Submit Answers</button>
+
+</form>    
+
+{% if submitted %}
+    <hr>
+
+    <h2>Exercise Result</h2>
+
+    <h3>
+        Your Score: {{ score }} / {{ exercises|length }}
+    </h3>
+
+    {% if score == exercises|length %}
+        <p>Excellent! All answers are correct.</p>
+    {% elif score > 0 %}
+        <p>Good effort! Keep practicing.</p>
+    {% else %}
+        <p>Keep learning and try again.</p>
+    {% endif %}
+
+{% endif %}
+
+
+
+</body>
+</html>

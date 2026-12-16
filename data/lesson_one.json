@@ -1,0 +1,92 @@
+
+{
+  "id": 1,
+  "title": "Greetings and Introductions",
+  "title_id": "Salam dan Perkenalan",
+  "level": "Beginner",
+  "topic": "Basic English Conversation",
+
+  "objectives": [
+    "Learn common English greetings",
+    "Introduce yourself in English",
+    "Ask someone's name"
+  ],
+
+  "vocabulary": [
+    {
+      "english": "Hello",
+      "indonesian": "Halo"
+    },
+    {
+      "english": "Good morning",
+      "indonesian": "Selamat pagi"
+    },
+    {
+      "english": "Good afternoon",
+      "indonesian": "Selamat siang"
+    },
+    {
+      "english": "Good evening",
+      "indonesian": "Selamat malam"
+    },
+    {
+      "english": "Goodbye",
+      "indonesian": "Selamat tinggal"
+    }
+  ],
+
+  "expressions": [
+    {
+      "english": "What is your name?",
+      "indonesian": "Siapa namamu?"
+    },
+    {
+      "english": "My name is Budi.",
+      "indonesian": "Nama saya Budi."
+    },
+    {
+      "english": "Nice to meet you.",
+      "indonesian": "Senang bertemu denganmu."
+    }
+  ],
+
+  "dialogue": [
+    {
+      "speaker": "A",
+      "text": "Hello! What is your name?"
+    },
+    {
+      "speaker": "B",
+      "text": "Hello! My name is Budi."
+    },
+    {
+      "speaker": "A",
+      "text": "Nice to meet you, Budi."
+    },
+    {
+      "speaker": "B",
+      "text": "Nice to meet you too."
+    }
+  ],
+
+  "exercise": [
+    {
+      "question": "How do you say 'Selamat pagi' in English?",
+      "options": [
+        "Good morning",
+        "Good evening",
+        "Goodbye"
+      ],
+      "answer": "Good morning"
+    },
+    {
+      "question": "How do you introduce yourself?",
+      "options": [
+        "Goodbye",
+        "My name is Budi",
+        "Good evening"
+      ],
+      "answer": "My name is Budi"
+    }
+  ]
+}
